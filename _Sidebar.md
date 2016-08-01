@@ -1,15 +1,12 @@
-Reference list
 
 Action list
-
-Action before Basic Code Line
 
 click=""
 
 change=""
 
-objectid.property=value
 
+objectid.property=value
 
 
 Alpha = Transparency (0 to 1)
