@@ -18,3 +18,4 @@ X = X-Axis Modifier (canvas size)
 
 Y = Y-Axis Modifier (canvas size)
 
+objectid.property=sliderid.value
