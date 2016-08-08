@@ -22,3 +22,4 @@ objectid.property=sliderid.value
 
 
 click="objectid.source=('assets/IMG.png');
+string(objectid.property) - to convert to string (text form)
