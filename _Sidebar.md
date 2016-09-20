@@ -23,3 +23,7 @@ objectid.property=sliderid.value
 
 click="objectid.source=('assets/IMG.png');
 String(objectid.property) - to convert to string (text form)
+
+var varID:datatype = value;
+
+boolean operators ( ==,&&,||,+,-,>,<,>=,<= )
